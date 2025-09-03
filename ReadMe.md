@@ -51,7 +51,7 @@ made by love: RUSTY J0y
 
 ---
 #### params:
-```cmd
+```
 
   params:
     --file string     Path to file to parse
@@ -65,7 +65,7 @@ In this section, you choose whether you want to analyze a folder or a single fil
 
 ---
 #### actions:
-```cmd
+```
   actions:
     --copy-files      Copy files to ./drivers/              (use with --dir  param)
     --print-all       Print all import functions            (use with --file param)
