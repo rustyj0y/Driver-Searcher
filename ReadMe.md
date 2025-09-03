@@ -84,19 +84,19 @@ Additionally, you can choose whether your filter should work recursively through
 ***
 ### Examples
 
-```cmd
+```
 driver-searcher.exe --file "C:\Users\RustyJ0y\Downloads\some-drivers.sys" --search zwtermin
 ```
 
-```cmd
+```
 driver-searcher.exe --file "C:\Users\RustyJ0y\Downloads\some-drivers.sys" --print-all
 ```
 
-```cmd
+```
 driver-searcher.exe --dir "C:\Users\RustyJ0y\Downloads\all-loldrivers-files" --search zwtermin --tree --copy-files
 ```
 
-```cmd
+```
 driver-searcher.exe --dir "C:\Program Files" --print-all --ext ".sys" --tree
 ```
 ***
